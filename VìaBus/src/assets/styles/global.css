@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    linear-gradient(
+      to bottom,
+      #020617,
+      #0f172a
+    );
+
+  color: white;
+
+  font-family: Arial, sans-serif;
+
+  min-height: 100vh;
+}
+
+section {
+  padding: 80px 40px;
+}
+
+button {
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.03);
+}

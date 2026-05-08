@@ -1,0 +1,15 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to bottom, #1559f8, #000000);
+
+  color: white;
+
+  font-family: Arial, sans-serif;
+
+  min-height: 100vh;
+}
